@@ -10,14 +10,15 @@ import Inbox from './pages/Inbox';
 import AddTask from './pages/AddTask';
 import Settings from './pages/Settings';
 import EditTask from './pages/EditTask';
+import Test from './pages/test';
 
 
 function App() {
   return (
     <Router>
-      <div className="flex">
+      <div className="flex w-screen overflow-x-hidden">
         <Sidebar />
-        <div className="ml-64 p-6 w-full">
+        <div className="p-6 w-full ml-64">
           <Routes>
             <Route path="/" element={<Dashboard />} />
             <Route path="/tasks" element={<MyTask />} />
@@ -27,6 +28,7 @@ function App() {
             <Route path="/inbox" element={<Inbox />} />
             <Route path="/settings" element={<Settings />} />
             <Route path="/edit-task/:id" element={<EditTask />} />
+            <Route path="/test" element={<Test />} />
           </Routes>
         </div>
       </div>

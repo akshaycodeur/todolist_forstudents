@@ -75,7 +75,7 @@ export default function MyTask() {
 
         <div>
             <div className="flex justify-between items-center mb-6">
-                <h2 className="text-3xl font-bold">My Tasks</h2>
+                <h2 className="text-3xl font-bold">My Taskxs</h2>
                 <BtnAddNewTask />
             </div>
 

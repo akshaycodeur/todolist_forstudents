@@ -7,10 +7,6 @@ export default function CardTask({ task, onDelete }) {
     const [modalType, setModalType] = useState(null);
 
 
-    // This function is attached to the buttons
-    // The intent is to pass the button action type to the modal
-    // The data (task) is already available to the component as props (task);
-    // The modal is supposed to have conditionals to decide what to show based on the type.
     function handleToggleModal(actionType) {
         setModalType(actionType);
     }
@@ -22,7 +18,6 @@ export default function CardTask({ task, onDelete }) {
     return (
         <div className="bg-white shadow rounded-lg p-4 border border-gray-200">
 
-            {/* This Modal component takes the current type state (handled by handleToggleModal) and the card props which is task */}
             {JSON.stringify(modalType)}
 
             {modalType && <Modal type={modalType} data={task} handleCloseModal={handleCloseModal} />}
